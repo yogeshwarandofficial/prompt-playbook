@@ -336,7 +336,7 @@ function InternshipsPage() {
                 </button>
                 <Link
                   to="/login"
-                  className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#A3E635] px-5 py-2.5 text-sm font-semibold text-[#101112] hover:bg-[#95d928] transition-colors"
+                  className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-[#CCF57E] px-5 py-2.5 text-sm font-semibold text-[#101112] hover:bg-[#BDE96D] transition-colors"
                 >
                   <LogIn className="h-4 w-4" aria-hidden="true" />
                   Intern Login

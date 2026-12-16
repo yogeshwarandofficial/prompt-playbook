@@ -87,8 +87,8 @@
   --popover-foreground: #171A20;
 
   /* Brand — Electric Green */
-  --primary: #B4F34A;
-  --primary-hover: #A4E33A;
+  --primary: #CCF57E;
+  --primary-hover: #BDE96D;
   --primary-foreground: #101114;
   --secondary: #A4E33A;
   --secondary-foreground: #101114;
@@ -113,7 +113,7 @@
 
   --border: #E5E8E2;
   --input: #FFFFFF;
-  --ring: #B4F34A;
+  --ring: #CCF57E;
 
   /* Domain colors */
   --domain-web:       #3B82F6;
@@ -161,7 +161,7 @@
   --warning: #D97706;
   --border: #E5E8E2;
   --input: #FFFFFF;
-  --ring: #B4F34A;
+  --ring: #CCF57E;
   --domain-web: #3B82F6;
   --domain-cloud: #D97706;
   --domain-app: #059669;

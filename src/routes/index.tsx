@@ -152,7 +152,7 @@ function HeroSection() {
             <div className="mt-7 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
               <Link
                 to={HERO_CONTENT.primaryButton.to}
-                className="inline-flex min-h-[44px] w-full sm:w-auto items-center justify-center gap-2 rounded-lg bg-[#A3E635] px-6 py-3 text-sm sm:text-base font-semibold text-[#101112] hover:bg-[#95d928] transition-colors focus-visible:outline-2 focus-visible:outline-[#101112] focus-visible:outline-offset-2"
+                className="inline-flex min-h-[44px] w-full sm:w-auto items-center justify-center gap-2 rounded-lg bg-[#CCF57E] px-6 py-3 text-sm sm:text-base font-semibold text-[#101112] hover:bg-[#BDE96D] transition-colors focus-visible:outline-2 focus-visible:outline-[#101112] focus-visible:outline-offset-2"
               >
                 {HERO_CONTENT.primaryButton.label}
                 <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
