@@ -117,7 +117,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content:
           "Free structured learning roadmaps, practical coding tutorials, and verifiable remote internships in Web Dev, Cloud AWS, App Dev, AI & Automation, and Digital Marketing for students and freshers in India.",
       },
-      { name: "keywords", content: "edtech platform, free tech education, computer science roadmaps 2026, remote tech internships india, learn full stack web development, cloud aws roadmap, flutter app development, python ai machine learning, verifiable student certificates, btech fresher jobs" },
       { name: "author", content: "Infynux Academy" },
       { name: "theme-color", content: "#0A0A0A" },
       { name: "classification", content: "Education, Online Learning, EdTech, Programming Tutorials, Career Roadmaps, Tech Internships" },
@@ -139,7 +138,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:image", content: DEFAULT_OG_IMAGE },
       { property: "og:image:alt", content: "Infynux Academy — Free Tech Roadmaps, Tutorials & Internships" },
       { property: "og:locale", content: "en_IN" },
-      { property: "og:keywords", content: "edtech platform, free tech roadmaps, coding tutorials, remote tech internships india, verifiable certificate" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@infynux" },
       { name: "twitter:creator", content: "@infynux" },
@@ -158,7 +156,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;0,14..32,900;1,14..32,400;1,14..32,500&family=JetBrains+Mono:wght@400;500&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;0,14..32,900;1,14..32,400;1,14..32,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap",
       },
       { rel: "icon", type: "image/png", href: "/favicon.png" },
     ],
@@ -209,7 +207,7 @@ function RootComponent() {
 
   return (
     <QueryClientProvider client={queryClient}>
-      <div className="relative flex min-h-screen flex-col bg-[#F9FAF5] text-slate-900 overflow-hidden font-sans">
+      <div className="relative flex min-h-screen flex-col bg-background text-foreground overflow-x-clip font-sans">
         {/* Subtle mesh background blobs */}
         <div className="pointer-events-none fixed inset-0 -z-50 overflow-hidden">
           <div className="absolute top-0 left-0 w-[500px] h-[500px] bg-primary/5 rounded-full blur-[100px] mix-blend-multiply opacity-50" />
@@ -227,11 +225,11 @@ function RootComponent() {
             href="https://whatsapp.com/channel/0029VbCVGAtBVJkxGWCc4002"
             target="_blank"
             rel="noreferrer"
-            className="fixed bottom-6 right-6 z-50 flex items-center gap-2 rounded-full bg-[#25D366] px-4 py-3 text-sm font-bold text-white shadow-[0_4px_15px_rgba(37,211,102,0.3)] transition-all hover:-translate-y-1 hover:bg-[#20bd5a] hover:shadow-[0_6px_20px_rgba(37,211,102,0.4)] font-orbitron"
+            className="fixed bottom-5 right-5 z-50 grid h-11 w-11 place-items-center rounded-full bg-[#25D366] text-white shadow-[0_2px_10px_rgba(37,211,102,0.22)] transition-all hover:-translate-y-0.5 hover:bg-[#20bd5a] hover:shadow-[0_4px_14px_rgba(37,211,102,0.3)] focus-visible:outline-2 focus-visible:outline-[#101114] focus-visible:outline-offset-2"
             aria-label="Join student community on WhatsApp"
+            title="Join student community on WhatsApp"
           >
-            <MessageCircle className="h-5 w-5" />
-            <span className="hidden sm:inline">Join student community</span>
+            <MessageCircle className="h-5 w-5" aria-hidden="true" />
           </a>
         )}
       </div>

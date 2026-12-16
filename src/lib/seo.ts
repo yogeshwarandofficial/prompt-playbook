@@ -4,7 +4,6 @@ export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-default.jpg`;
 export const ACADEMY_LOGO_URL = `${SITE_URL}/INfynux-Logo 1.png`;
 export const GOOGLE_SITE_VERIFICATION = "Ma6YRQTl3lraifErr73MP_T7VPQpllsXy9FGWbEc8Gs";
 
-import { EDUTECH_MASTER_KEYWORDS, formatKeywords } from "./seo-keywords";
 
 /**
  * Return strict HTTPS canonical URL without trailing slashes
@@ -52,20 +51,16 @@ export function createSeoHead({
   const canonical = canonicalUrl(path);
   const absoluteImage = image.startsWith("http") ? image : `${SITE_URL}${image.startsWith("/") ? image : `/${image}`}`;
 
-  // Format keyword string combining specific keywords with relevant master EdTech keywords
-  const formattedKeywords = formatKeywords(keywords, tags, EDUTECH_MASTER_KEYWORDS.slice(0, 10));
-
   const meta: Array<Record<string, string>> = [
     { title },
     { name: "description", content: description },
-    { name: "keywords", content: formattedKeywords },
     { name: "author", content: author },
     { name: "theme-color", content: "#0A0A0A" },
     
     // EdTech Taxonomy & Semantic Crawling Tags
     { name: "classification", content: "Education, Technology, Programming, Developer Roadmaps, Internships" },
     { name: "subject", content: "Computer Science, Software Engineering, Web Development, Cloud Computing, Mobile Apps, AI" },
-    { name: "audience", content: "Students, College Freshers, Software Engineers, Career Changers, Indian Tech Graduates" },
+    { name: "audience", content: "College Students, Freshers, Software Engineers, Career Changers, Indian Tech Graduates" },
     { name: "coverage", content: "India, Worldwide" },
     { name: "distribution", content: "Global" },
     { name: "rating", content: "General" },
@@ -82,7 +77,6 @@ export function createSeoHead({
     { property: "og:image:height", content: "630" },
     { property: "og:image:alt", content: title },
     { property: "og:locale", content: "en_IN" },
-    { property: "og:keywords", content: formattedKeywords },
 
     // Twitter Card Tags
     { name: "twitter:card", content: "summary_large_image" },
@@ -104,7 +98,6 @@ export function createSeoHead({
   }
 
   if (type === "article") {
-    meta.push({ name: "news_keywords", content: formattedKeywords });
     if (publishedTime) {
       meta.push({ property: "article:published_time", content: publishedTime });
     }

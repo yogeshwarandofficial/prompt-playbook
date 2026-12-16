@@ -1246,9 +1246,9 @@ export const TESTIMONIALS = [
 export const FAQS = [
   { question: "Is Infynux Academy really free?", answer: "Yes — every roadmap, tutorial, and resource is free. We monetize through internship partnerships, not students." },
   { question: "How do I apply for an internship?", answer: "Open the Internships page, pick a domain, click Apply Now, and fill out the short form. We respond within 2–3 business days." },
-  { question: "Will I get a certificate?", answer: "Yes — every completed internship comes with a verifiable certificate." },
+  { question: "Will I get a certificate?", answer: "Yes — every completed internship includes a completion certificate." },
   { question: "Is the internship remote?", answer: "All internships are remote-first so you can work from anywhere in India." },
-  { question: "Who can apply?", answer: "School students, college students, and freshers. No prior experience required for entry-level domains." },
+  { question: "Who can apply?", answer: "College students and freshers. No prior experience required for entry-level domains." },
   { question: "What domains are available?", answer: "Web Development, Cloud (AWS), App Development, AI & Automation, and Digital Marketing." },
   { question: "How long is the internship?", answer: "Typically 4–8 weeks depending on the project and domain." },
   { question: "Do you provide mentorship?", answer: "Yes — every intern is paired with a mentor for code reviews and weekly check-ins." },

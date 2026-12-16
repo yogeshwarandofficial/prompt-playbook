@@ -228,7 +228,7 @@ export function ApplicationModal({ open, domain, onClose }: Props) {
   return (
     <Dialog open={open} onOpenChange={(o) => { if (!o) onClose(); }}>
       <DialogContent
-        className="max-h-[95vh] w-[95vw] overflow-y-auto sm:max-w-[640px] p-0 bg-gradient-to-b from-[#090909] to-[#050505] border border-[#7CFF2B]/20 rounded-[24px] sm:rounded-[28px] shadow-[0_0_60px_rgba(124,255,43,0.08),0_30px_80px_rgba(0,0,0,0.75)] text-white font-sans [&>button]:hidden"
+        className="max-h-[95vh] w-[95vw] overflow-y-auto sm:max-w-[640px] p-0 bg-dark-bg border border-dark-border rounded-2xl shadow-2xl text-white font-sans [&>button]:hidden"
         aria-describedby="modal-desc"
       >
         <div className="px-5 py-5 sm:px-8 sm:py-7 sm:pb-5 flex justify-between items-start border-b border-white/5">
@@ -241,8 +241,8 @@ export function ApplicationModal({ open, domain, onClose }: Props) {
                   className="w-full h-full object-contain drop-shadow-[0_0_8px_rgba(212,175,55,0.45)] drop-shadow-[0_0_18px_rgba(124,255,43,0.08)]"
                 />
               </div>
-              <h2 className="text-[22px] sm:text-[26px] font-extrabold text-white">
-                Infynux <span className="text-[#7CFF2B]">Academy</span>
+              <h2 className="text-[22px] sm:text-[26px] font-bold text-white">
+                Infynux <span className="text-primary">Academy</span>
               </h2>
             </div>
             <p id="modal-desc" className="mt-2 text-[#8F9B8F] text-sm leading-relaxed max-w-[95%] sm:max-w-[85%]">
@@ -260,19 +260,19 @@ export function ApplicationModal({ open, domain, onClose }: Props) {
         {/* SUCCESS STATE */}
         {state === "success" ? (
           <div className="flex flex-col items-center py-16 px-8 text-center space-y-6">
-            <div className="w-20 h-20 rounded-full flex items-center justify-center bg-[#7CFF2B]/10 shadow-[0_4px_20px_rgba(124,255,43,0.15)] border border-[#7CFF2B]/20">
-              <CheckCircle2 className="h-10 w-10 text-[#7CFF2B]" />
+            <div className="w-20 h-20 rounded-full flex items-center justify-center bg-primary/15 border border-primary/30">
+              <CheckCircle2 className="h-10 w-10 text-primary" />
             </div>
-            <h3 className="text-2xl font-extrabold text-white">
+            <h3 className="text-2xl font-bold text-white">
               APPLICATION SUBMITTED!
             </h3>
-            <p className="text-[#8F9B8F] text-[15px] leading-relaxed max-w-sm mx-auto">
+            <p className="text-dark-muted text-[15px] leading-relaxed max-w-sm mx-auto">
               We'll review your credentials and reach out to you at your verified email address within <strong className="text-white">2–3 business days</strong>.
             </p>
             <button
               type="button"
               onClick={onClose}
-              className="mt-4 w-full max-w-xs p-4 rounded-[18px] bg-gradient-to-r from-[#69FF2A] to-[#28E56A] text-[#050505] text-base font-extrabold transition-all hover:-translate-y-0.5 shadow-[0_12px_30px_rgba(124,255,43,0.25)] hover:shadow-[0_18px_40px_rgba(124,255,43,0.35)]"
+              className="mt-4 w-full max-w-xs p-4 rounded-xl bg-primary text-primary-foreground text-base font-semibold transition-colors hover:bg-primary-hover"
             >
               CLOSE WINDOW
             </button>
@@ -431,7 +431,7 @@ export function ApplicationModal({ open, domain, onClose }: Props) {
             <button
               type="submit"
               disabled={state === "loading"}
-              className="mt-6 w-full p-[18px] border-none rounded-[18px] bg-gradient-to-r from-[#69FF2A] to-[#28E56A] text-[#050505] text-base font-extrabold cursor-pointer transition-all duration-300 tracking-wide shadow-[0_12px_30px_rgba(124,255,43,0.25)] hover:-translate-y-0.5 hover:shadow-[0_18px_40px_rgba(124,255,43,0.35)] disabled:opacity-60 disabled:cursor-not-allowed disabled:transform-none flex justify-center items-center gap-2"
+              className="mt-6 w-full p-4 border-none rounded-xl bg-primary text-primary-foreground text-base font-semibold cursor-pointer transition-colors tracking-wide hover:bg-primary-hover disabled:opacity-60 disabled:cursor-not-allowed flex justify-center items-center gap-2"
             >
               {state === "loading" ? (
                 <><Loader2 className="h-5 w-5 animate-spin" /> SUBMITTING...</>
