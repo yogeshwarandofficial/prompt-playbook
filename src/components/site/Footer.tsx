@@ -142,7 +142,7 @@ export function Footer() {
           className="mt-14 mb-10 sm:mt-20 sm:mb-14 select-none overflow-hidden"
           aria-hidden="true"
         >
-          <div className="font-display font-bold tracking-[-0.045em] leading-[0.9] text-white text-[clamp(2.35rem,9.2vw,8rem)] whitespace-nowrap">
+          <div className="font-display font-bold tracking-[-0.045em] leading-[0.9] text-white text-[clamp(1.85rem,8.8vw,8rem)] whitespace-nowrap">
             Infynux<span className="text-[#A3E635]">.</span>Academy
           </div>
         </div>
